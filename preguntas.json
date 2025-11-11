@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es la función principal de un diodo en un circuito electrónico?",
+    "options": {
+      "A": "Amplificar una señal de voltaje",
+      "B": "Permitir el paso de corriente en un solo sentido",
+      "C": "Almacenar energía eléctrica",
+      "D": "Regular el voltaje a un nivel constante"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 2,
+    "question": "¿Qué dispositivo se utiliza para almacenar carga eléctrica en un campo eléctrico?",
+    "options": {
+      "A": "Resistor",
+      "B": "Inductor",
+      "C": "Capacitor",
+      "D": "Transistor"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Según la Ley de Ohm, si se aumenta el voltaje en un circuito con resistencia constante, ¿qué sucede con la corriente?",
+    "options": {
+      "A": "Disminuye",
+      "B": "Se mantiene igual",
+      "C": "Aumenta",
+      "D": "Se invierte"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 4,
+    "question": "¿Cuál es la unidad básica de la corriente eléctrica?",
+    "options": {
+      "A": "Voltio (V)",
+      "B": "Vatio (W)",
+      "C": "Ohmio (Ω)",
+      "D": "Amperio (A)"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": 5,
+    "question": "Un transistor BJT tiene tres terminales llamados:",
+    "options": {
+      "A": "Fuente, Drenaje y Puerta",
+      "B": "Base, Colector y Emisor",
+      "C": "Ánodo, Cátodo y Puerta",
+      "D": "Positivo, Negativo y Tierra"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 6,
+    "question": "¿Qué tipo de corriente proporciona una batería?",
+    "options": {
+      "A": "Corriente Alterna (CA)",
+      "B": "Corriente Continua (CC)",
+      "C": "Corriente Pulsante",
+      "D": "Corriente Variable"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "La fórmula para calcular la potencia en un circuito es:",
+    "options": {
+      "A": "P = V * I",
+      "B": "P = V / I",
+      "C": "P = R * I",
+      "D": "P = V * R"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 8,
+    "question": "En un circuito en serie, si una bombilla se funde, ¿qué le sucede a las demás?",
+    "options": {
+      "A": "Siguen encendidas",
+      "B": "Se apagan todas",
+      "C": "Brillan más",
+      "D": "Brillan menos"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 9,
+    "question": "¿Qué componente se caracteriza por oponerse a los cambios en la corriente?",
+    "options": {
+      "A": "Capacitor",
+      "B": "Resistor",
+      "C": "Diodo Zener",
+      "D": "Inductor"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Un LED es un tipo especial de:",
+    "options": {
+      "A": "Transistor",
+      "B": "Diodo",
+      "C": "Capacitor",
+      "D": "Resistor variable"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 11,
+    "question": "¿Cuál es el propósito de un divisor de voltaje?",
+    "options": {
+      "A": "Aumentar el voltaje de entrada",
+      "B": "Crear un voltaje de salida menor que el de entrada",
+      "C": "Convertir CA a CC",
+      "D": "Filtrar ruido de la señal"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 12,
+    "question": "La Ley de Corrientes de Kirchhoff establece que:",
+    "options": {
+      "A": "La suma de voltajes en una malla es cero",
+      "B": "La suma de corrientes que entran a un nodo es igual a la suma de las que salen",
+      "C": "La resistencia total es la suma de las resistencias individuales",
+      "D": "La potencia disipada es igual a la potencia generada"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 13,
+    "question": "¿Qué significa el acrónimo PCB en electrónica?",
+    "options": {
+      "A": "Printed Circuit Board (Placa de Circuito Impreso)",
+      "B": "Power Control Block (Bloque de Control de Potencia)",
+      "C": "Personal Computer Bus (Bus de Computadora Personal)",
+      "D": "Programmable Component Bank (Banco de Componentes Programable)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Un relé es un dispositivo que:",
+    "options": {
+      "A": "Amplifica señales de audio",
+      "B": "Mide la temperatura",
+      "C": "Permite controlar un circuito de alta potencia con uno de baja potencia",
+      "D": "Almacena datos digitales"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 15,
+    "question": "El color de la banda de tolerancia en una resistencia de 4 bandas que indica 'oro' representa:",
+    "options": {
+      "A": "1%",
+      "B": "2%",
+      "C": "5%",
+      "D": "10%"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 16,
+    "question": "¿Cuál es la principal diferencia entre un transistor BJT y un MOSFET?",
+    "options": {
+      "A": "El BJT es controlado por corriente, el MOSFET por voltaje",
+      "B": "El MOSFET solo funciona en corriente alterna",
+      "C": "El BJT tiene más de tres terminales",
+      "D": "No hay diferencia, son el mismo componente"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 17,
+    "question": "La unidad de la capacitancia es el:",
+    "options": {
+      "A": "Faradio (F)",
+      "B": "Henrio (H)",
+      "C": "Ohmio (Ω)",
+      "D": "Coulombio (C)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 18,
+    "question": "En un circuito en paralelo, el voltaje a través de cada componente es:",
+    "options": {
+      "A": "Diferente para cada uno",
+      "B": "El mismo para todos",
+      "C": "Proporcional a su resistencia",
+      "D": "Cero"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 19,
+    "question": "¿Qué componente se usa comúnmente para suavizar el rizado en la salida de una fuente de alimentación?",
+    "options": {
+      "A": "Un diodo",
+      "B": "Un inductor",
+      "C": "Un capacitor electrolítico",
+      "D": "Un resistor de pull-up"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 20,
+    "question": "Un 'cortocircuito' ocurre cuando:",
+    "options": {
+      "A": "Se interrumpe el paso de la corriente",
+      "B": "Se crea una ruta de muy baja resistencia, causando una corriente excesiva",
+      "C": "La resistencia del circuito es demasiado alta",
+      "D": "El voltaje es demasiado bajo"
+    },
+    "correct_answer": "B"
+  }
+]
